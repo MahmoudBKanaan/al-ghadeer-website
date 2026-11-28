@@ -1,16 +1,18 @@
+import menu from './menu-data.json' with { type: 'json' };
+
 export const serviceHours = {
   breakfast: { opens: '06:00', closes: '10:00', text: 'من ٦ صباحًا إلى ١٠ صباحًا' },
   main: { opens: '15:00', closes: '02:00', text: 'من ٣ عصرًا إلى ٢ صباحًا' },
 };
 
-const mapsName = 'مطعم سيل الغدير';
+export const restaurantNameText = menu.brand.name;
 const englishName = 'Sail Al Ghadir Restaurant';
 
 export const restaurant = {
-  name: 'مطعم .S. الغدير',
-  mapsName,
+  name: restaurantNameText,
+  mapsName: restaurantNameText,
   englishName,
-  searchAliases: [mapsName, englishName, 'Al Ghadeer Restaurant', 'Al Ghadir Restaurant'],
+  searchAliases: [englishName, ...menu.brand.aliases],
   city: 'حفر الباطن',
   district: 'حي النهضة',
   street: 'هارون الرشيد',
@@ -43,9 +45,6 @@ export function currentMenuService(now = new Date()) {
   if (time >= main.opens || time < main.closes) return 'main';
   return null;
 }
-
-// Isolate the right-to-left name where HTML direction attributes are unavailable.
-export const restaurantNameText = '\u2067' + restaurant.name + '\u2069';
 
 export const navigation = [
   { path: '/', label: 'الرئيسية', key: 'home' },
