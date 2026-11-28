@@ -596,7 +596,7 @@
           "id": "meat-mutabbal",
           "name": "متبل باللحم",
           "prices": [
-            17
+            15
           ],
           "description": "متبل الباذنجان مع اللحم.",
           "photoPrompt": "creamy eggplant mutabbal topped with browned chopped meat"
@@ -605,7 +605,7 @@
           "id": "meat-hummus",
           "name": "حمص باللحم",
           "prices": [
-            17
+            15
           ],
           "description": "حمص مهروس يُقدَّم مع اللحم.",
           "photoPrompt": "creamy chickpea hummus topped with browned chopped meat"
@@ -623,7 +623,7 @@
           "id": "cheese-liver",
           "name": "كبدة بالجبن",
           "prices": [
-            19
+            18
           ],
           "description": "كبدة مطهوة تُقدَّم مع الجبن.",
           "photoPrompt": "sautéed liver pieces with melted cheese visible on top"
@@ -632,7 +632,7 @@
           "id": "cheese-tomato-meat",
           "name": "لحم بالطماطم والجبن",
           "prices": [
-            19
+            18
           ],
           "description": "لحم مطهو مع الطماطم والجبن.",
           "photoPrompt": "sautéed chopped meat in tomato sauce with melted white cheese in skillet"
@@ -677,7 +677,7 @@
           "id": "meat-eggs",
           "name": "بيض باللحم",
           "prices": [
-            17
+            15
           ],
           "description": "طبق بيض مطهو مع اللحم.",
           "photoPrompt": "scrambled eggs with browned minced meat in small pan"
