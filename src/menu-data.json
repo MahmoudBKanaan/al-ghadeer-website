@@ -171,7 +171,7 @@
           "id": "tomato-kofta",
           "name": "كفتة بالطماطم",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم مع صلصة الطماطم.",
           "photoPrompt": "oval minced meat kofta patties in bright tomato sauce on dark shallow plate"
@@ -180,7 +180,7 @@
           "id": "pomegranate-kofta",
           "name": "كفتة بالرمان",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم بطابع حامض وحلو من الرمان.",
           "photoPrompt": "minced meat kofta patties glazed with pomegranate molasses and a few arils"
@@ -189,7 +189,7 @@
           "id": "tahini-kofta",
           "name": "كفتة بالطحينة",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم مع صلصة الطحينة الكريمية.",
           "photoPrompt": "minced meat kofta patties in creamy pale tahini sauce, dark plate"
@@ -198,7 +198,7 @@
           "id": "tomato-kofta-pot",
           "name": "فخار كفتة بالطماطم",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم بالطماطم تُقدَّم في طبق فخاري.",
           "photoPrompt": "brown round rustic clay pot of baked meat kofta and red tomato sauce"
@@ -207,7 +207,7 @@
           "id": "pomegranate-kofta-pot",
           "name": "فخار كفتة بالرمان",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم بالرمان تُقدَّم في طبق فخاري.",
           "photoPrompt": "brown round rustic clay pot of kofta with dark pomegranate glaze"
@@ -216,7 +216,7 @@
           "id": "tahini-kofta-pot",
           "name": "فخار كفتة بالطحينة",
           "prices": [
-            30
+            25
           ],
           "description": "كفتة لحم بصلصة الطحينة تُقدَّم في طبق فخاري.",
           "photoPrompt": "brown round rustic clay pot of baked kofta under light tahini sauce",
