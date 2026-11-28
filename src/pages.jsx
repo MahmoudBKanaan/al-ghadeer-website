@@ -1,5 +1,5 @@
 import {
-  Bike, Clock3, MapPin, ShoppingBag, Sparkles, UtensilsCrossed,
+  Bike, Clock3, MapPin, MessageSquare, ShoppingBag, Sparkles, UtensilsCrossed,
 } from 'lucide-react';
 import { href, restaurant, services } from './config.js';
 import { itemById } from './catalog.js';
@@ -40,6 +40,12 @@ function BranchAddress({ showEnglishName = false }) {
 function DirectionsLink() {
   return <a className="button button-red" href={restaurant.exactMapUrl} target="_blank" rel="noopener noreferrer">
     <MapPin size={19} aria-hidden="true" />الاتجاهات على خرائط Google
+  </a>;
+}
+
+function ReviewLink() {
+  return <a className="button button-light" href={restaurant.googleReviewUrl} target="_blank" rel="noopener noreferrer">
+    <MessageSquare size={19} aria-hidden="true" />قيّم تجربتك على خرائط Google
   </a>;
 }
 
@@ -107,7 +113,7 @@ export function LocationsPage() {
         <p className="inline-fact"><UtensilsCrossed size={19} aria-hidden="true" />جلسات للأفراد فقط</p>
         <p className="inline-fact"><Bike size={19} aria-hidden="true" />طلبات سفري وتوصيل مجاني</p>
         <MenuHours />
-        <div className="actions"><DirectionsLink /><WhatsAppButton className="button-light">اسأل عن موقع الفرع</WhatsAppButton></div>
+        <div className="actions"><DirectionsLink /><WhatsAppButton className="button-light">اسأل عن موقع الفرع</WhatsAppButton><ReviewLink /></div>
       </div>
     </article>
     <div className="center-actions"><LinkButton to="/menu/" className="button-light">تصفّح قائمة الطعام</LinkButton></div>
@@ -123,7 +129,7 @@ export function ContactPage() {
       <div className="actions"><WhatsAppButton className="button-red">راسلنا على واتساب</WhatsAppButton><PhoneLink className="button button-light" /></div>
       <div className="contact-secondary"><h3>روابط التواصل الاجتماعي</h3><SocialGrid /></div>
     </div>
-    <div className="center-actions"><LinkButton to="/locations/" className="button-light">معلومات الفرع</LinkButton></div>
+    <div className="center-actions"><LinkButton to="/locations/" className="button-light">معلومات الفرع</LinkButton><ReviewLink /></div>
   </>;
 }
 

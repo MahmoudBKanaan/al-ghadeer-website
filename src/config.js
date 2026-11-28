@@ -27,6 +27,7 @@ export const restaurant = {
   mainMenuHoursText: `بقية القائمة ${serviceHours.main.text}`,
   currency: 'SAR',
   exactMapUrl: 'https://maps.app.goo.gl/HJChFRbZ5P5wad367',
+  googleReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJZRYSyf9B1z8RJ8jS5sk-Pvs',
   social: {
     tiktok: 'https://www.tiktok.com/@s.gadr?_r=1&_t=ZS-9BEIpVyo7SJ',
     snapchat: 'https://www.snapchat.com/add/s.gadr?share_id=vCdCKaPzh98&locale=ar-SA',
