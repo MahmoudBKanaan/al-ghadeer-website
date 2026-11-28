@@ -29,6 +29,20 @@ function Services() {
   </div>;
 }
 
+function BranchAddress({ showEnglishName = false }) {
+  return <address className="location-address">
+    شارع {restaurant.street}، {restaurant.district}، {restaurant.city} <bdi>{restaurant.postalCode}</bdi>، {restaurant.country}<br />
+    العنوان المختصر <bdi dir="ltr">{restaurant.shortAddress}</bdi>
+    {showEnglishName && <><br /><bdi lang="en" dir="ltr">{restaurant.englishName} · An Nahdah, Hafar Al Batin</bdi></>}
+  </address>;
+}
+
+function DirectionsLink() {
+  return <a className="button button-red" href={restaurant.exactMapUrl} target="_blank" rel="noopener noreferrer">
+    <MapPin size={19} aria-hidden="true" />الاتجاهات على خرائط Google
+  </a>;
+}
+
 export function HomePage() {
   return <>
     <section className="hero">
@@ -55,9 +69,10 @@ export function HomePage() {
       </div>
     </section>
     <section className="location-banner section-block" aria-labelledby="home-contact-title">
-      <SectionHeading id="home-contact-title" title={`زورونا في ${restaurant.district}`} text={`تجدون الفرع على خرائط Google باسم «${restaurant.mapsName}» في ${restaurant.city}.`} />
+      <SectionHeading id="home-contact-title" title={`زوروا ${restaurant.name}`} />
+      <BranchAddress />
+      <div className="actions"><DirectionsLink /><LinkButton to="/locations/" className="button-light">ساعات العمل ومعلومات الفرع</LinkButton></div>
       <div className="home-social"><SocialGrid /></div>
-      <LinkButton to="/locations/" className="button-light">العنوان وخريطة الوصول</LinkButton>
     </section>
   </>;
 }
@@ -87,16 +102,12 @@ export function LocationsPage() {
       <div className="location-content">
         <p className="eyebrow"><span aria-hidden="true" />نرحّب بكم</p>
         <h2><RestaurantName /> · {restaurant.district}</h2>
-        <p className="location-address">
-          شارع {restaurant.street}، {restaurant.district}، {restaurant.city} <bdi>{restaurant.postalCode}</bdi>، {restaurant.country}<br />
-          <bdi lang="en" dir="ltr">{restaurant.englishName} · An Nahdah, Hafar Al Batin</bdi><br />
-          العنوان المختصر <bdi dir="ltr">{restaurant.shortAddress}</bdi>
-        </p>
+        <BranchAddress showEnglishName />
         <p className="inline-fact"><Clock3 size={19} aria-hidden="true" />{restaurant.hoursText}</p>
         <p className="inline-fact"><UtensilsCrossed size={19} aria-hidden="true" />جلسات للأفراد فقط</p>
         <p className="inline-fact"><Bike size={19} aria-hidden="true" />طلبات سفري وتوصيل مجاني</p>
         <MenuHours />
-        <div className="actions"><a className="button button-red" href={restaurant.exactMapUrl} target="_blank" rel="noopener noreferrer"><MapPin size={19} aria-hidden="true" />الاتجاهات على خرائط Google</a><WhatsAppButton className="button-light">اسأل عن موقع الفرع</WhatsAppButton></div>
+        <div className="actions"><DirectionsLink /><WhatsAppButton className="button-light">اسأل عن موقع الفرع</WhatsAppButton></div>
       </div>
     </article>
     <div className="center-actions"><LinkButton to="/menu/" className="button-light">تصفّح قائمة الطعام</LinkButton></div>

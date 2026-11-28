@@ -2,10 +2,7 @@
   "brand": {
     "name": "مطعم سيل الغدير",
     "nameShort": "سيل الغدير",
-    "aliases": [
-      "Al Ghadeer Restaurant",
-      "Al Ghadir Restaurant"
-    ],
+    "englishName": "Sail Al Ghadir Restaurant",
     "city": "حفر الباطن",
     "district": "حي النهضة",
     "whatsapp": "0501083083",

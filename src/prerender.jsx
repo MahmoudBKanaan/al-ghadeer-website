@@ -34,7 +34,7 @@ function restaurantSchema(siteUrl) {
   const home = absolute('/', siteUrl);
   const menuUrl = absolute('/menu/', siteUrl);
   const prices = items.flatMap(item => item.prices);
-  const profiles = Object.values(restaurant.social).filter(Boolean);
+  const profiles = [restaurant.exactMapUrl, ...Object.values(restaurant.social)].filter(Boolean);
   return {
     '@type': 'Restaurant',
     '@id': `${home}#restaurant`,

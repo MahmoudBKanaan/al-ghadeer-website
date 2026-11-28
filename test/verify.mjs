@@ -3,7 +3,7 @@ import { readFileSync, statSync } from 'node:fs';
 import { resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { resolveBase, resolveSiteUrl } from '../scripts/settings.mjs';
-import { currentMenuService } from '../src/config.js';
+import { currentMenuService, restaurant } from '../src/config.js';
 
 const project = fileURLToPath(new URL('../', import.meta.url));
 const dist = resolve(project, process.env.DIST_DIR || 'dist');
@@ -169,9 +169,21 @@ for (const route of routes) {
   const itemRoute = route.match(/^\/menu\/([^/]+)\/$/);
   if (indexable) {
     assert(schemaBlocks.length > 0, `${route}: missing production JSON-LD`);
+    const entities = schemaBlocks.flatMap(block => block['@graph']);
+    const expectedAliases = [menu.brand.nameShort, menu.brand.englishName];
     if (route === '/') {
-      assert(types.includes('Restaurant') && types.includes('WebSite'), 'Home page must describe the restaurant and website');
-      const business = schemaBlocks.flatMap(block => block['@graph']).find(node => node['@type'] === 'Restaurant');
+      const website = entities.find(node => node['@type'] === 'WebSite');
+      assert.equal(website?.name, menu.brand.name, 'Website must use the restaurant’s full Arabic name');
+      assert.deepEqual(website.alternateName, expectedAliases, 'Website must use its short Arabic and English brand names');
+      assert.equal(website.publisher?.['@id'], `${siteUrl}#restaurant`, 'Website must identify its restaurant');
+    }
+    if (route === '/' || route === '/locations/') {
+      const business = entities.find(node => node['@type'] === 'Restaurant');
+      assert.equal(business?.['@id'], `${siteUrl}#restaurant`, `${route}: inconsistent restaurant identity`);
+      assert.equal(business.name, menu.brand.name, `${route}: incorrect restaurant name`);
+      assert.deepEqual(business.alternateName, expectedAliases, `${route}: incorrect alternate business names`);
+      assert.equal(business.hasMap, restaurant.exactMapUrl, `${route}: incorrect directions link`);
+      assert(business.sameAs?.includes(restaurant.exactMapUrl), `${route}: restaurant must identify its Maps listing`);
       const periods = business.openingHoursSpecification;
       assert(Array.isArray(periods), 'Restaurant must publish both daily shifts');
       assert.deepEqual(periods.map(({ opens, closes }) => `${opens}-${closes}`).sort(),

@@ -6,13 +6,12 @@ export const serviceHours = {
 };
 
 export const restaurantNameText = menu.brand.name;
-const englishName = 'Sail Al Ghadir Restaurant';
 
 export const restaurant = {
   name: restaurantNameText,
   mapsName: restaurantNameText,
-  englishName,
-  searchAliases: [englishName, ...menu.brand.aliases],
+  englishName: menu.brand.englishName,
+  searchAliases: [menu.brand.nameShort, menu.brand.englishName],
   city: 'حفر الباطن',
   district: 'حي النهضة',
   street: 'هارون الرشيد',

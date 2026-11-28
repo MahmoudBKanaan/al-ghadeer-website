@@ -10,7 +10,7 @@
 | الاسم المكتوب في الشعار | الغدير |
 | الاسم في خرائط Google | مطعم سيل الغدير |
 | الاسم بالإنجليزية في الموقع | `Sail Al Ghadir Restaurant` |
-| تهجئات إنجليزية بديلة | `Al Ghadeer Restaurant`، `Al Ghadir Restaurant` |
+| الاسم العربي المختصر | سيل الغدير |
 | عنوان الفرع | شارع هارون الرشيد، حي النهضة، حفر الباطن 39958، المملكة العربية السعودية |
 | العنوان المختصر | `CNMB4635` |
 | إحداثيات الفرع في خرائط Google | خط العرض `28.4331423`، خط الطول `45.9266663` |
@@ -112,7 +112,7 @@
 ## ٨. خطة SEO للمحتوى العربي والبحث باسم إنجليزي
 
 1. استخدم «مطعم سيل الغدير» و«حي النهضة، حفر الباطن» في عناوين الصفحات والمحتوى المرئي بطريقة طبيعية. اكتب عنواناً ووصفاً مميزين لكل صفحة ولكل صنف. اجعل الروابط النصية تربط الفئات والأصناف والصفحات العامة، واستخدم عناوين HTML هرمية وصوراً بأوصاف مناسبة. يُولّد HTML وقت البناء حتى يظهر المحتوى عند طلب الصفحة مباشرة. [دليل JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) · [الروابط القابلة للزحف](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)
-2. تبقى الصفحات عربية. تسجّل البيانات المنظمة «مطعم سيل الغدير» في الحقل `name`، وهو الاسم الظاهر في خرائط Google، وتدرج الاسم الإنجليزي `Sail Al Ghadir Restaurant` والتهجئتين البديلتين ضمن `alternateName`. لا حاجة لإشارات لغة بديلة لغياب صفحات مترجمة. الاسم اللاتيني إشارة مساعدة للتعرف على العلامة عند البحث عنه. ظهور الموقع وترتيبه واستعلامات البحث التي تفعّله تحددها محركات البحث. [الاسم البديل في Schema.org](https://schema.org/alternateName) · [إدارة المواقع متعددة اللغات](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) · [دليل SEO الأساسي](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+2. تبقى الصفحات عربية. تسجّل البيانات المنظمة «مطعم سيل الغدير» في الحقل `name`، وهو الاسم الظاهر في خرائط Google، وتدرج «سيل الغدير» و`Sail Al Ghadir Restaurant` ضمن `alternateName`. يربط الحقل `sameAs` المطعم بملفه على خرائط Google وحساباته الاجتماعية. [أسماء المواقع في بحث Google](https://developers.google.com/search/docs/appearance/site-names) · [دليل SEO الأساسي](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 3. تتضمن بيانات `Restaurant` في الصفحة الرئيسية وصفحة الفرع العنوان المختصر والشارع والحي والمدينة والرمز البريدي وإحداثيات الفرع، إلى جانب الاسم والهاتف وساعات العمل ورابط القائمة. أضف بيانات التنقل وسعر الصنف عند ثبوته، واختبر صيغة JSON-LD. إمكانية ظهور نتائج محسّنة تعتمد على أهلية Google وجودة المعلومات المتاحة. [بيانات النشاط التجاري المنظمة](https://developers.google.com/search/docs/appearance/structured-data/local-business)
 4. عند اختيار النطاق، مرر `SITE_URL` إلى البناء ليولد عناوين canonical وروابط مشاركة وخريطة موقع للنطاق النهائي. أرسل `sitemap.xml` إلى Search Console بعد النشر واختبر الصفحات الرئيسية وتفاصيل الأصناف بأداة فحص العنوان. [العناوين الأساسية](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) · [خرائط المواقع](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start)
 5. تحقّق من ملف النشاط التجاري للفرع وأضف رابط الموقع والمنيو والرقم والعنوان الكامل والفئة والساعات والصور. حافظ على تطابق البيانات المنشورة في الموقع وخرائط Google والحسابات. تظهر النتائج المحلية بحسب الصلة والمسافة والشهرة. [ترتيب نتائج الأنشطة المحلية](https://support.google.com/business/answer/7091)

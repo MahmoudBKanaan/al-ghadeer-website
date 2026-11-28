@@ -127,9 +127,8 @@ svg { flex: none; vertical-align: middle; }
 .service-card p, .story-card p { color: var(--muted); font-size: .88rem; }
 .location-banner { padding: clamp(24px, 4.5vw, 55px); border-radius: var(--radius-large); background: var(--blue-deep); box-shadow: var(--shadow-lift); }
 .location-banner h2, .location-banner .eyebrow { color: white; }
-.location-banner .section-intro { color: #eef1fd; }
+.location-banner .location-address { margin-block: 8px 18px; color: #eef1fd; }
 .location-banner .eyebrow > span { background: #ff8e90; box-shadow: 0 2px 5px #ff8e9059; }
-.location-banner > .button { margin-block-start: 16px; }
 .location-banner :focus-visible { outline-color: var(--red-pale); }
 .home-social { max-width: 550px; margin-block-start: 14px; }
 .menu-hours { display: grid; gap: 4px; width: fit-content; max-width: 100%; padding: 10px 14px; border-radius: var(--radius-small); color: var(--blue-dark); background: var(--surface-low); font-size: .82rem; font-weight: 700; text-align: start; box-shadow: var(--shadow); }
@@ -158,7 +157,7 @@ svg { flex: none; vertical-align: middle; }
 .map-caption { margin-top: 13px; padding: 4px 13px; border-radius: 99px; color: var(--blue-dark); background: white; font-weight: 850; box-shadow: var(--shadow-low); }
 .location-content, .contact-card { padding: clamp(18px, 3vw, 40px); }
 .location-content h2, .contact-primary h2 { font-size: clamp(1.28rem, 2.5vw, 2rem); font-weight: 850; }
-.location-address { margin-block: 6px 12px; color: var(--muted); }
+.location-address { margin-block: 6px 12px; color: var(--muted); font-style: normal; }
 .inline-fact { display: flex; align-items: center; gap: 8px; color: var(--blue-dark); font-size: .92rem; font-weight: 730; }
 .location-content .actions { margin-block-start: 17px; }
 .fine-print { margin-block-start: 10px; color: var(--muted); font-size: .78rem; }
