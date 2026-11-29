@@ -455,7 +455,7 @@
           "id": "arabic-shawarma",
           "name": "شاورما عربي",
           "prices": [
-            17
+            15
           ],
           "description": "لفّة شاورما مقطّعة إلى قطع على الطريقة العربية.",
           "photoPrompt": "toasted Arabic shawarma wrap cut into several bite-size pieces, exposed filling"
@@ -464,7 +464,7 @@
           "id": "long-shawarma",
           "name": "شاورما صاروخ",
           "prices": [
-            12
+            10
           ],
           "description": "لفّة شاورما طويلة بخبز رقيق.",
           "photoPrompt": "single extra-long thin shawarma wrap, diagonal, toasted exterior and open cross section"
@@ -473,7 +473,7 @@
           "id": "long-cheese-shawarma",
           "name": "شاورما صاروخ بالجبنة",
           "prices": [
-            13
+            11
           ],
           "description": "لفّة شاورما طويلة مع الجبنة.",
           "photoPrompt": "single extra-long thin shawarma wrap cut to reveal shawarma meat and melted cheese"
@@ -482,7 +482,7 @@
           "id": "small-shawarma",
           "name": "شاورما صغير",
           "prices": [
-            6
+            5
           ],
           "description": "ساندويتش شاورما بحجم صغير.",
           "photoPrompt": "one small compact toasted shawarma wrap with simple exposed filling"
@@ -491,7 +491,7 @@
           "id": "small-cheese-shawarma",
           "name": "شاورما صغير بالجبنة",
           "prices": [
-            7
+            6
           ],
           "description": "ساندويتش شاورما صغير مع الجبنة.",
           "photoPrompt": "one small compact toasted shawarma wrap with visible melted cheese"
